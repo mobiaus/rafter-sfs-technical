@@ -6,8 +6,8 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
   import.meta.url
 ).toString()
 
-const PDF_URL = 'https://zlyqiqrgdgjbsynbuycp.supabase.co/storage/v1/object/public/public-assets/Technical%20Cut%20Sheets_CEE%20ZEE%20Roll%20Forming.pdf'
-const PDF_DOWNLOAD_URL = 'https://zlyqiqrgdgjbsynbuycp.supabase.co/storage/v1/object/public/public-assets/Technical%20Cut%20Sheets_CEE%20ZEE%20Roll%20Forming.pdf'
+const PDF_URL = 'https://zlyqiqrgdgjbsynbuycp.supabase.co/storage/v1/object/public/public-assets/Technical%20Cut%20Sheets_CEE%20ZEE%20Roll%20Forming_2.pdf'
+const PDF_DOWNLOAD_URL = 'https://zlyqiqrgdgjbsynbuycp.supabase.co/storage/v1/object/public/public-assets/Technical%20Cut%20Sheets_CEE%20ZEE%20Roll%20Forming_2.pdf'
 
 export default function PdfSpreadViewer() {
   const [pdfDoc, setPdfDoc] = useState(null)
